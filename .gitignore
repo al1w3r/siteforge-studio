@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyc
+projects/*.json
+SELL_KIT/
+README_BUYER.md
+.DS_Store
+Thumbs.db
